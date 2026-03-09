@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "489930794978",
+    "project_id": "letsconnect-b9a72",
+    "storage_bucket": "letsconnect-b9a72.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:489930794978:android:122b1b1953096dcb737bbb",
+        "android_client_info": {
+          "package_name": "com.letsconnect.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAvFoafbugwwO3MAcOD8Q4HB0UOSP6V2Cg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
